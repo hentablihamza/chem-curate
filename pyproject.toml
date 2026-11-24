@@ -1,0 +1,80 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "chem-curate"
+version = "0.1.0"
+description = "Reproducible bioactivity and chemical structure curation pipeline for QSAR and ML drug discovery"
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [
+    { name = "Hamza Hentabli" },
+]
+requires-python = ">=3.10"
+keywords = [
+    "cheminformatics",
+    "drug-discovery",
+    "qsar",
+    "rdkit",
+    "bioactivity",
+    "machine-learning",
+    "computational-chemistry",
+    "curation",
+]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Science/Research",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Topic :: Scientific/Engineering :: Chemistry",
+    "Topic :: Scientific/Engineering :: Bio-Informatics",
+]
+dependencies = [
+    "rdkit>=2023.9.1",
+    "pandas>=2.0",
+    "numpy>=1.24",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=7.0",
+]
+notebooks = [
+    "jupyter",
+    "ipykernel",
+    "nbformat",
+    "nbclient",
+]
+
+[project.urls]
+Homepage = "https://github.com/hentablihamza/chem-curate"
+Repository = "https://github.com/hentablihamza/chem-curate"
+Issues = "https://github.com/hentablihamza/chem-curate/issues"
+
+[project.scripts]
+chem-curate = "chem_curate.cli:main"
+
+[tool.hatch.build.targets.wheel]
+# Hatchling discovers the src/ layout automatically.
+
+[tool.hatch.build.targets.sdist]
+include = [
+    "src/chem_curate",
+    "tests",
+    "examples",
+    "README.md",
+    "LICENSE",
+    "CITATION.cff",
+    "environment.yml",
+    "pyproject.toml",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]

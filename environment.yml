@@ -1,0 +1,12 @@
+name: chem-curate
+channels:
+  - conda-forge
+  - defaults
+dependencies:
+  - python>=3.10
+  - rdkit>=2023.09
+  - pandas>=2.0
+  - numpy>=1.24
+  - pip
+  - pip:
+      - -e .

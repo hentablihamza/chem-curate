@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+title: chem-curate
+message: If you use this software, please cite it using the metadata below.
+type: software
+authors:
+  - family-names: Hentabli
+    given-names: Hamza
+repository-code: https://github.com/hentablihamza/chem-curate
+url: https://github.com/hentablihamza/chem-curate
+abstract: >
+  Reproducible bioactivity and chemical structure curation pipeline
+  for QSAR and machine-learning drug discovery. chem-curate standardizes
+  SMILES, harmonizes activity units to nM and pActivity, aggregates
+  discordant replicates, and annotates PAINS/Brenk alerts plus
+  drug-likeness descriptors.
+keywords:
+  - cheminformatics
+  - drug discovery
+  - QSAR
+  - RDKit
+  - bioactivity
+  - machine learning
+license: MIT
+version: 0.1.0
+date-released: "2026-11-24"

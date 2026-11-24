@@ -1,0 +1,41 @@
+# SYNTHETIC DEMO DATASET — chem-curate
+# Structures are real, well-known drug or tool-compound SMILES, but the
+# bioactivity values, assay IDs, targets-as-used-here, and qualifiers are
+# invented for demonstration. These are NOT real ChEMBL or PubChem
+# measurements. Do not use this file as training or benchmark data.
+compound_id,compound_name,smiles,standard_type,standard_relation,standard_value,standard_units,target_name,assay_id,demo_note
+DEMO001,Aspirin (sodium salt),CC(=O)Oc1ccccc1C(=O)[O-].[Na+],IC50,=,50,uM,PTGS1,DEMOASS001,salt form (Na+); value in uM
+DEMO002,Ibuprofen,CC(C)Cc1ccc(C(C)C(=O)O)cc1,IC50,=,25,uM,PTGS2,DEMOASS002,value in uM
+DEMO003,Caffeine,Cn1c(=O)c2c(ncn2C)n(C)c1=O,Ki,=,50000,nM,ADORA2A,DEMOASS003,consistent replicate (nM)
+DEMO003,Caffeine,Cn1c(=O)c2c(ncn2C)n(C)c1=O,Ki,=,45,uM,ADORA2A,DEMOASS004,consistent replicate (45 uM = 45000 nM)
+DEMO004,Paracetamol,CC(=O)Nc1ccc(O)cc1,IC50,=,100,uM,PTGS1,DEMOASS005,value in uM
+DEMO005,Imatinib,Cc1ccc(cc1Nc2nccc(n2)c3cccnc3)NC(=O)c4ccc(cc4)CN5CCN(CC5)C,IC50,=,12,nM,ABL1,DEMOASS006,discordant replicate group (12 nM)
+DEMO005,Imatinib,Cc1ccc(cc1Nc2nccc(n2)c3cccnc3)NC(=O)c4ccc(cc4)CN5CCN(CC5)C,IC50,=,15,nM,ABL1,DEMOASS007,discordant replicate group (15 nM)
+DEMO005,Imatinib,Cc1ccc(cc1Nc2nccc(n2)c3cccnc3)NC(=O)c4ccc(cc4)CN5CCN(CC5)C,IC50,=,2000,nM,ABL1,DEMOASS008,discordant replicate (2000 nM; range > 1 log unit)
+DEMO006,Gefitinib,COc1cc2ncnc(Nc3ccc(F)c(Cl)c3)c2cc1OCCCN1CCOCC1,IC50,>,10000,nM,EGFR,DEMOASS009,censored qualifier (>)
+DEMO007,Erlotinib,C#Cc1cccc(Nc2ncnc3cc(OCCOC)c(OCCOC)cc23)c1,IC50,=,2,nM,EGFR,DEMOASS010,
+DEMO008,Dasatinib,Cc1nc(Nc2ncc(s2)C(=O)Nc3c(C)cccc3Cl)cc(n1)N4CCN(CC4)CCO,IC50,=,0.55,nM,ABL1,DEMOASS011,
+DEMO009,Sunitinib,CCN(CC)CCNC(=O)c1c(C)[nH]c(/C=C2\C(=O)Nc3ccc(F)cc32)c1C,IC50,=,10,nM,KDR,DEMOASS012,
+DEMO010,Sorafenib,CNC(=O)c1cc(Oc2ccc(NC(=O)Nc3ccc(Cl)c(C(F)(F)F)c3)cc2)ccn1,IC50,=,15,nM,KDR,DEMOASS013,
+DEMO011,Fluoxetine hydrochloride,CNCCC(Oc1ccc(C(F)(F)F)cc1)c1ccccc1.Cl,Ki,=,7,nM,SLC6A4,DEMOASS014,salt form (HCl)
+DEMO012,Metformin hydrochloride,CN(C)C(=N)N=C(N)N.Cl,IC50,=,1,mM,PRKAB1,DEMOASS015,salt form (HCl); value in mM
+DEMO013,Warfarin,CC(=O)CC(c1ccccc1)c1c(O)c2ccccc2oc1=O,Ki,=,1.5,uM,VKORC1,DEMOASS016,value in uM
+DEMO014,Propranolol,CC(C)NCC(O)COc1cccc2ccccc12,Ki,=,1.8,nM,ADRB1,DEMOASS017,
+DEMO015,Losartan,CCCCC1=NC(=C(N1CC2=CC=C(C=C2)C3=CC=CC=C3C4=NNN=N4)Cl)CO,IC50,=,20,nM,AGTR1,DEMOASS018,
+DEMO016,Omeprazole,COc1ccc2[nH]c(nc2c1)S(=O)Cc1ncc(C)c(OC)c1C,IC50,=,0.5,uM,ATP4A,DEMOASS019,value in uM
+DEMO017,Ciprofloxacin,C1CC1N2C=C(C(=O)C3=CC(=C(C=C32)N4CCNCC4)F)C(=O)O,IC50,=,15,nM,Ecoli DNA gyrase,DEMOASS020,
+DEMO018,Tamoxifen,CCC(=C(c1ccccc1)c1ccc(OCCN(C)C)cc1)c1ccccc1,IC50,=,30,nM,ESR1,DEMOASS021,
+DEMO019,Methotrexate,CN(Cc1cnc2nc(N)nc(N)c2n1)c1ccc(C(=O)NC(CCC(=O)O)C(=O)O)cc1,Ki,=,1.2,nM,DHFR,DEMOASS022,
+DEMO020,Ibrutinib,C=CC(=O)N1CCCC(C1)n1nc(-c2ccc(Oc3ccccc3)cc2)c2c(N)ncnc12,IC50,=,0.5,nM,BTK,DEMOASS023,
+DEMO021,Atorvastatin,CC(C)c1c(C(=O)Nc2ccccc2)c(-c2ccccc2)c(-c2ccc(F)cc2)n1CCC(O)CC(O)CC(=O)O,IC50,=,8,nM,HMGCR,DEMOASS024,
+DEMO022,Diazepam,CN1C(=O)CN=C(c2ccccc2)c2cc(Cl)ccc12,Ki,=,6.3,nM,GABRA1,DEMOASS025,
+DEMO023,Catechol,Oc1ccccc1O,IC50,=,5,uM,demo_target,DEMOASS026,PAINS / Brenk alert example (catechol)
+DEMO024,N-Phenylrhodanine,O=C1CSC(=S)N1c1ccccc1,IC50,=,2.5,uM,demo_target,DEMOASS027,PAINS / Brenk alert example (rhodanine)
+DEMO025,Ethanol + acetic acid,CCO.CC(=O)O,IC50,=,10,nM,demo_target,DEMOASS028,organic mixture (should be dropped)
+DEMO026,Invalid record,C1CCCCC,IC50,=,10,nM,demo_target,DEMOASS029,invalid SMILES (unclosed ring)
+DEMO027,Diclofenac (sodium salt),O=C([O-])Cc1ccccc1Nc1c(Cl)cccc1Cl.[Na+],IC50,=,0.04,uM,PTGS2,DEMOASS030,salt form (Na+); value in uM
+DEMO028,Vemurafenib,CCCS(=O)(=O)Nc1ccc(F)c(C(=O)c2c[nH]c3ncc(Cl)cc23)c1F,IC50,=,31,nM,BRAF,DEMOASS031,
+DEMO029,Salicylic acid,O=C(O)c1ccccc1O,pIC50,=,4.5,pIC50,PTGS1,DEMOASS032,already-logged pIC50 value
+DEMO030,Estradiol,C[C@]12CC[C@@H]3c4ccc(O)cc4CC[C@H]3[C@@H]1CC[C@@H]2O,Ki,=,50,pM,ESR1,DEMOASS033,value in pM
+DEMO031,Nicotine,CN1CCC[C@H]1c1cccnc1,Ki,=,,nM,CHRNA4,DEMOASS034,missing bioactivity value
+DEMO032,Theophylline,Cn1c(=O)c2[nH]cnc2n(C)c1=O,Ki,=,0,nM,ADORA1,DEMOASS035,non-positive concentration
