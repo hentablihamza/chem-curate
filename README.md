@@ -3,7 +3,6 @@
 **Reproducible bioactivity and chemical structure curation for QSAR and ML drug discovery.**
 
 [![CI](https://github.com/hentablihamza/chem-curate/actions/workflows/ci.yml/badge.svg)](https://github.com/hentablihamza/chem-curate/actions/workflows/ci.yml)
-[![License: Apache-2.0](https://img.shields.io/badge/License-Apache_2.0-blue.svg)](LICENSE)
 [![Python 3.10+](https://img.shields.io/badge/python-3.10+-blue.svg)](https://www.python.org)
 
 `chem-curate` turns messy ChEMBL-, PubChem-, or spreadsheet-style bioactivity exports into a clean, ML-ready table. It standardizes structures with RDKit, harmonizes activity units to nanomolar and pActivity (`-log10(M)`), aggregates replicate measurements, flags (or drops) discordant values, and annotates PAINS / Brenk alerts plus core drug-likeness descriptors — with a full audit trail of every dropped or flagged row.
@@ -172,6 +171,3 @@ Hentabli, H. (2026). chem-curate (version 0.1.0) [Computer software].
 https://github.com/hentablihamza/chem-curate
 ```
 
-## License
-
-Licensed under the [Apache License 2.0](LICENSE). Copyright 2026 Hamza Hentabli.
