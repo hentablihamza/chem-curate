@@ -5,7 +5,7 @@
 [![CI](https://github.com/hentablihamza/chem-curate/actions/workflows/ci.yml/badge.svg)](https://github.com/hentablihamza/chem-curate/actions/workflows/ci.yml)
 [![Python 3.10+](https://img.shields.io/badge/python-3.10+-blue.svg)](https://www.python.org)
 
-`chem-curate` turns messy ChEMBL-, PubChem-, or spreadsheet-style bioactivity exports into a clean, ML-ready table. It standardizes structures with RDKit, harmonizes activity units to nanomolar and pActivity (`-log10(M)`), aggregates replicate measurements, flags (or drops) discordant values, and annotates PAINS / Brenk alerts plus core drug-likeness descriptors — with a full audit trail of every dropped or flagged row.
+`chem-curate` turns messy ChEMBL-, PubChem-, or spreadsheet-style bioactivity exports into a clean, ML-ready table. It standardizes structures with RDKit, harmonizes activity units to nanomolar and pActivity (`-log10(M)`), aggregates replicate measurements, flags (or drops) discordant values, and annotates PAINS / Brenk alerts plus core drug-likeness descriptors, with a full audit trail of every dropped or flagged row.
 
 ## Why chem-curate?
 
@@ -19,7 +19,7 @@ Anyone who has built a QSAR or ML model from public bioactivity data has run int
 
 These are well-documented failure modes (see Fourches et al., *J. Chem. Inf. Model.* 2010, and standard ChEMBL curation practice). `chem-curate` applies those rules in one reproducible command, and tells you exactly what happened at each stage.
 
-It is aimed at drug-discovery researchers and Ph.D. students who need a transparent, citable preprocessing step — not a black box.
+It is aimed at drug-discovery researchers and Ph.D. students who need a transparent, citable preprocessing step, not a black box.
 
 ## Pipeline overview
 
@@ -28,7 +28,7 @@ It is aimed at drug-discovery researchers and Ph.D. students who need a transpar
 | 1. Parse SMILES | Flag empty or invalid SMILES with a reason | Drop |
 | 2. Standardize | Remove salts / keep largest organic fragment, neutralize charges; optional metal disconnection and tautomer canonicalization | Keep parent |
 | 3. Structure filters | Drop multi-organic mixtures, inorganics, organometallics; optional MW bounds | Drop |
-| 4. Harmonize activity | Convert M / mM / µM / nM / pM → nM and `pActivity`; accept already-logged pIC50 / pKi / pKd / pEC50 | — |
+| 4. Harmonize activity | Convert M / mM / µM / nM / pM → nM and `pActivity`; accept already-logged pIC50 / pKi / pKd / pEC50 |, |
 | 5. Qualifiers | Handle `=`, `<`, `<=`, `>`, `>=`, `~` | Keep exact `=` only |
 | 6. Deduplicate | Group by InChIKey (or canonical SMILES); median or mean of `pActivity` | Median |
 | 7. Discordance | Flag groups with `pActivity_range > 1.0` log unit | Flag (keep) |
